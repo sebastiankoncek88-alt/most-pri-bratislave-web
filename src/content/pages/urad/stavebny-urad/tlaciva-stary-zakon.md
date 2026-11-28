@@ -2,7 +2,7 @@
 title: "Tlačivá podľa pôvodného stavebného zákona (50/1976 Zb.)"
 section: urad
 group: "Stavanie a územie"
-order: 30.5132
+order: 30.5131
 parent: "stavebny-urad"
 updated: 2026-04-24
 source: "https://www.mostpribratislave.sk/28313/tlaciva-v-zmysle-zakona-501976-zb-o-uzemnom-planovani-a-stavebnom-poriadku-stavebny-zakon"

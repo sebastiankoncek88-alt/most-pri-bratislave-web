@@ -2,7 +2,7 @@
 title: "Obnova a reštaurovanie"
 section: obec
 group: "Kultúra, šport, spolky"
-order: 33.5109
+order: 33.5108
 parent: "farnost"
 updated: 2026-11-28
 source: "https://www.mostpribratislave.sk/1393/obnova-a-restaurovanie"
