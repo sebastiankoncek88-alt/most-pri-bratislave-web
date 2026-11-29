@@ -2,7 +2,7 @@
 title: "Rekonštrukcia ulice Budovateľská"
 section: aktuality
 group: "Z obce"
-order: 10.5091
+order: 10.5092
 parent: "projekty"
 updated: 2026-11-16
 source: "https://www.mostpribratislave.sk/31652/rekonstrukcia-ulice-budovatelska"

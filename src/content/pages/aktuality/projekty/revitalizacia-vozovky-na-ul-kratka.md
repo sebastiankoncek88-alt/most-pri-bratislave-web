@@ -2,9 +2,9 @@
 title: "Revitalizácia vozovky na ul. Krátka"
 section: aktuality
 group: "Z obce"
-order: 10.5087
+order: 10.5088
 parent: "projekty"
-updated: 2026-11-28
+updated: 2026-11-29
 source: "https://www.mostpribratislave.sk/31272/revitalizacia-vozovky-na-ul-kratka"
 ---
 

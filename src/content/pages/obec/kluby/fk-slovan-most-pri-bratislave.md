@@ -2,9 +2,9 @@
 title: "FK Slovan Most pri Bratislave"
 section: obec
 group: "Kultúra, šport, spolky"
-order: 32.5116
+order: 32.5117
 parent: "kluby"
-updated: 2026-11-28
+updated: 2026-11-29
 source: "https://www.mostpribratislave.sk/1399/fk-slovan-most-pri-bratislave"
 ---
 
