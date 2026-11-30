@@ -2,7 +2,6 @@
 title: "Adventný Most pri Bratislave 2026"
 date: 2026-11-18
 category: "Oznam"
-time: "17:37"
 image: "/media/0835119dac142157.jpg"
 excerpt: "Obec Most pri Bratislave pozýva všetkých obyvateľov na Adventný Most 2026. Čakajú nás adventné dielničky, vianočné trhy, kultúrne vystúpenia a spoločné predvianočné stretnutia. Príďte si vychutnať adventnú atmosféru a pr"
 source: "https://www.mostpribratislave.sk/novinka/144491/adventny-most-pri-bratislave-2026"
