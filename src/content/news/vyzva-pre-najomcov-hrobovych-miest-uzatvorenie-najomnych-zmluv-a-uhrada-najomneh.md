@@ -2,7 +2,6 @@
 title: "Výzva pre nájomcov hrobových miest – uzatvorenie nájomných zmlúv a úhrada nájomného"
 date: 2026-11-19
 category: "Obecný úrad"
-time: "13:14"
 image: "/media/b94bbf35552bcd64.jpg"
 excerpt: "Obec Most pri Bratislave ako správca pohrebísk v Moste pri Bratislave a v miestnej časti Studené vyzýva všetkých nájomcov hrobových miest, ktorí k dnešnému dňu nemajú uzatvorenú nájomnú zmluvu na hrobové miesto alebo nem"
 source: "https://www.mostpribratislave.sk/novinka/144531/vyzva-pre-najomcov-hrobovych-miest-uzatvorenie-najomnych-zmluv-a-uhrada-najomneho"

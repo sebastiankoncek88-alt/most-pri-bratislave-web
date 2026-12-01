@@ -1,9 +1,27 @@
 {
  "stats": {
-  "open": 2,
+  "open": 4,
   "solved": 1656
  },
  "items": [
+  {
+   "id": "16814",
+   "title": "Vyrezaný otvor na ulici Jantárová-Studené",
+   "status": "Práve riešime",
+   "received": "2026-11-29",
+   "answered": null,
+   "answer": "Dobrý deň prajem,\n\nprosím Vás, napíšte mi na mail [starosta@mostpribratislave.sk](mailto:starosta@mostpribratislave.sk)\n\ndohodneme si ďalší postup.\n\nveľká vďaka.\n\nS pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16814/vyrezany-otvor-na-ulici-jantarova-studene"
+  },
+  {
+   "id": "16807",
+   "title": "Sťažnosť a žiadosť",
+   "status": "Práve riešime",
+   "received": "2026-11-28",
+   "answered": null,
+   "answer": "Dobrý deň prajem.\n\nprosím Vás, táto situácia je tak vážna, že Vám v prvom rade odporúčam privolať políciu. Či už štátnu, alebo našu obecnú.\n\nzároveň nechávam podnet \"v riešení\". Budem kontaktovať majiteľa objektu a  budem Vás informovať.\n\ns pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16807/staznost-a-ziadost"
+  },
   {
    "id": "16800",
    "title": "Simná údržba",
@@ -165,24 +183,6 @@
    "answered": "2026-10-29",
    "answer": "Dobrý deň,\n\nďakujem za Váš podnet a za upozornenie na situáciu v časti Studené.\n\nTéme lietania s dronmi sme sa už venovali v rámci predchádzajúceho podnetu, v ktorom sme zverejnili informácie o pravidlách lietania v riadenom vzdušnom priestore Letiska M. R. Štefánika v Bratislave a o možnostiach postupu pri podozrení na porušenie predpisov.\n\nOdpoveď nájdete na našej webovej stránke:  \n<https://www.mostpribratislave.sk/podnety-a-otazky/13148/dron>\n\nAj na základe ďalšieho upozornenia sme tému opätovne otvorili a pripravili samostatný oznam, ktorý zrozumiteľne približuje základné pravidlá lietania s dronmi a odporúčaný postup v prípade podozrenia na porušenie platných predpisov.\n\nOznam je zverejnený na webovej stránke obce:  \n<https://www.mostpribratislave.sk/novinka/143297/upozornenie-na-lietanie-s-dronmi>\n\nĎakujem, že ste svoj podnet formulovali vecne a s cieľom zvýšiť informovanosť obyvateľov. Verím, že zverejnené informácie budú užitočné aj pre ďalších občanov, ktorí sa s podobnou situáciou stretnú.\n\nS pozdravom,\n\nRentková.",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16578/drony-lietajuce-nad-domami-v-studenom"
-  },
-  {
-   "id": "16567",
-   "title": "Ostrov buriny na ceste",
-   "status": "Vyriešený",
-   "received": "2026-10-27",
-   "answered": "2026-10-29",
-   "answer": "Dobrý deň,\n\nďakujem za upozornenie na neudržiavanú plochu.\n\nVáš podnet som postúpila na Referát odpadového hospodárstva a životného prostredia, ktorý zabezpečí výzvu vlastníkovi, resp. správcovi dotknutej plochy na vykonanie nápravy a odstránenie nežiaduceho stavu. V prípade, že vlastník alebo správca nápravu nezabezpečí, obec pristúpi k pokoseniu predmetnej plochy a vzniknuté náklady bude následne požadovať od zodpovedného správcu.\n\nĎakujem, že upozorňujete na nedostatky vo verejnom priestore a pomáhate nám zlepšovať stav našej obce.\n\nS pozdravom,\n\nRentková.",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16567/ostrov-buriny-na-ceste"
-  },
-  {
-   "id": "16556",
-   "title": "Zber zelezneho srotu",
-   "status": "Vyriešený",
-   "received": "2026-10-26",
-   "answered": "2026-10-27",
-   "answer": "Dobrý deň,\n\nďakujem za Váš podnet a upozornenie.\n\nVáš podnet som postúpila Obecnej polícii so žiadosťou o pravidelnejšie kontroly zamerané na neoprávnené nakladanie s odpadmi.\n\nV prípade podomových zberačov odpadu je však potrebné zdôrazniť, že pokiaľ im obyvatelia budú odpad vykladať pred domy alebo im ho priamo odovzdávať, budú sa do obce opakovane vracať.\n\nTíto zberači nemajú s obcou uzatvorenú žiadnu zmluvu a nie je nám známe, či disponujú potrebnými oprávneniami na nakladanie s odpadmi. Osobitne závažné je to v prípade nebezpečných odpadov, ako sú napríklad autobatérie.\n\nZároveň upozorňujem, že odovzdávanie odpadu neoprávneným osobám môže byť v rozpore s platnými právnymi predpismi a všeobecne záväzným nariadením obce o nakladaní s odpadmi. Zodpovednosť za správne odovzdanie odpadu preto nesú aj samotní obyvatelia.\n\nĎakujem za pochopenie a za spoluprácu pri ochrane životného prostredia v našej obci.\n\nS pozdravom,\n\nRentková.",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16556/zber-zelezneho-srotu"
   }
  ]
 }
