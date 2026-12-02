@@ -2,7 +2,6 @@
 title: "Oznámenie o úmrtí biskupa Dr. Ludwig Schwarz SDB - rodáka z našej obce"
 date: 2026-11-23
 category: "Oznam"
-time: "15:48"
 image: "/media/a01bf14c4b963b5b.jpg"
 excerpt: "Oznámenie o úmrtí biskupa Dr. Ludwig Schwarz SDB - rodáka z našej obce"
 source: "https://www.mostpribratislave.sk/novinka/144715/oznamenie-o-umrti-biskupa-dr-ludwig-schwarz-sdb-rodaka-z-nasej-obce"

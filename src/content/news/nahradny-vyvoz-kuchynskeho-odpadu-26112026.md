@@ -2,7 +2,6 @@
 title: "Náhradný vývoz kuchynského odpadu 26.11.2026"
 date: 2026-11-25
 category: "Odpady"
-time: "13:26"
 excerpt: "Náhradný vývoz kuchynského odpadu 26.11.2026"
 source: "https://www.mostpribratislave.sk/novinka/144872/nahradny-vyvoz-kuchynskeho-odpadu-26112026"
 ---

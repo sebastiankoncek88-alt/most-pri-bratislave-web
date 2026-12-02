@@ -3,7 +3,7 @@ title: "Obecné zastupiteľstvo"
 section: samosprava
 group: "Vedenie obce"
 order: 2
-updated: 2026-10-20
+updated: 2026-12-01
 source: "https://www.mostpribratislave.sk/1403/obecne-zastupitelstvo"
 ---
 
@@ -13,15 +13,15 @@ source: "https://www.mostpribratislave.sk/1403/obecne-zastupitelstvo"
 
 1. Viliam Čulman - [v.culman@mostpribratislave.sk](mailto:v.culman@mostpribratislave.sk)
 2. BSBA Marek Luciak - [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
-3. Ing. František Mastný - [mastny@mostpribratislave.sk](mailto:mastny@mostpribratislave.sk)
-4. Jozef Máté - [j.mate@mostpribratislave.sk](mailto:j.mate@mostpribratislave.sk)
+3. Mgr. Eva Drozdová - [drozdova@mostpribratislave.sk](mailto:drozdova@mostpribratislave.sk)
+4. Ing. Júlia Pavelková - [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
 5. Ing. Marek Plocháň - [plochan@mostpribratislave.sk](mailto:plochan@mostpribratislave.sk)
 6. Martin Pôbiš - [pobis@mostpribratislave.sk](mailto:pobis@mostpribratislave.sk)
-7. Radoslav Ragan - [r.ragan@mostpribratislave.sk](mailto:r.ragan@mostpribratislave.sk)
-8. Ing. Marek Rendek - [m.rendek@mostpribratislave.sk](mailto:m.rendek@mostpribratislave.sk)
-9. JUDr. Igor Straka - [straka@mostpribratislave.sk](mailto:straka@mostpribratislave.sk)
-10. Tomáš Šoltés - [soltes@mostpribratislave.sk](mailto:soltes@mostpribratislave.sk)
-11. Mgr. Ľudmila Trsťanová - [l.trstanova@mostpribratislave.sk](mailto:l.trstanova@mostpribratislave.sk)
+7. Martin Janták - [jantak@mostpribratislave.sk](mailto:jantak@mostpribratislave.sk)
+8. Ing. Dušan Nochta - [nochta@mostpribratislave.sk](mailto:nochta@mostpribratislave.sk)
+9. Mgr. Michal Pataky - [pataky@mostpribratislave.sk](mailto:pataky@mostpribratislave.sk)
+10. Mgr. Katarína Rentková - [k.rentkova@mostpribratislave.sk](mailto:k.rentkova@mostpribratislave.sk)
+11. Mgr. Michaela Šipošová - [siposova@mostpribratislave.sk](mailto:siposova@mostpribratislave.sk)
 
 ## Súbory na stiahnutie
 <ul class="file-list">

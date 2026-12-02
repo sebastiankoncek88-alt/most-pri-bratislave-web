@@ -3,95 +3,105 @@ title: "Komisie obecného zastupiteľstva"
 section: samosprava
 group: "Vedenie obce"
 order: 3
-updated: 2026-04-02
+updated: 2026-12-01
 source: "https://www.mostpribratislave.sk/1406/komisie-oz"
 ---
 
 #### Komisia pre podnikanie, rozpočet, financie, nakladanie s majetkom a Eurofondy
 
-Ing. Marek Rendek - predseda komisie [m.rendek@mostpribratislave.sk](mailto:m.rendek@mostpribratislave.sk)
+##### Všeobecný email:  [financie@mostpribratislave.sk](mailto:financie@mostpribratislave.sk)
 
-Jana Cingelová - členka komisie [ekonom@mostpribratislave.sk](mailto:ekonom@mostpribratislave.sk)
+Ing. Dušan Nochta - predseda komisie [nochta@mostpribratislave.sk](mailto:nochta@mostpribratislave.sk)
 
-Ing. František Mastný - člen komisie [mastny@mostpribratislave.sk](mailto:mastny@mostpribratislave.sk)
+Martin Janták - člen komisie [jantak@mostpribratislave.sk](mailto:jantak@mostpribratislave.sk)
 
-Mgr. Michaela Šipošová - členka komisie [siposova@mostpribratislave.sk](mailto:siposova@mostpribratislave.sk)
+BSBA ,Marek Luciak - člen komisie [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
+
+Mgr. Michal Pataky - člen komisie [pataky@mostpribratislave.sk](mailto:pataky@mostpribratislave.sk)
+
+Jessica Šuryová - členka komisie
 
 #### Komisia **pre výstavbu, dopravu a územné plánovanie**
 
-Ing. Marek Plocháň - predseda komisie [plochan@mostpribratislave.sk](mailto:plochan@mostpribratislave.sk)
+##### Všeobecný email:  [vystavba@mostpribratislave.sk](mailto:vystavba@mostpribratislave.sk)
 
-Viliam Čulman - člen komisie [v.culman@mostpribratislave.sk](mailto:v.culman@mostpribratislave.sk)
+Martin Janták - predseda komisie [jantak@mostpribratislave.sk](mailto:jantak@mostpribratislave.sk)
 
-Ing. Stanislav Hrkeľ - člen komisie [hrkel@mostpribratislave.sk](mailto:hrkel@mostpribratislave.sk)
-
-Ing. Marcel Michta - člen komisie [michta@mostpribratislave.sk](mailto:michta@mostpribratislave.sk)
+Ing. Dušan Nochta - člen komisie [nochta@mostpribratislave.sk](mailto:nochta@mostpribratislave.sk)
 
 Radoslav Ragan - člen komisie [r.ragan@mostpribratislave.sk](mailto:r.ragan@mostpribratislave.sk)
 
-Iveta Kvasnicová - členka komisie [kvasnicova@mostpribratislave.sk](mailto:kvasnicova@mostpribratislave.sk)
+Jakub Velický - člen komisie
+
+Lukas Michalovich - člen komisie
 
 #### Komisia pre sociálne veci, zdravotníctvo a opatrovateľskú službu
 
-Mgr. Ľudmila Trsťanová - predsedkyňa komisie [l.trstanova@mostpribratislave.sk](mailto:l.trstanova@mostpribratislave.sk)
+##### Všeobecný email:  [zdravotnictvo@mostpribratislave.sk](mailto:zdravotnictvo@mostpribratislave.sk)
 
-Mgr. Michaela Šipošová – členka komisie [siposova@mostpribratislave.sk](mailto:siposova@mostpribratislave.sk)
+Mgr. Eva Drozdová - predsedkyňa komisie [drozdova@mostpribratislave.sk](mailto:drozdova@mostpribratislave.sk)
 
-Jana Cingelová – členka komisie [ekonom@mostpribratislave.sk](mailto:ekonom@mostpribratislave.sk)
+Ing. Júlia Pavelková – členka komisie [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
 
-Mgr. Iveta Sarangová - členka komisie [socialne@mostpribratislave.sk](mailto:socialne@mostpribratislave.sk)
+Anna Štefanovová - členka komisie
+
+Jessica Šuryová - členka komisie
+
+Viera Čechová - členka komisie
 
 #### Komisia pre školstvo, kultúru, mládež, seniorov a šport
 
-Jozef Máté - predseda komisie [j.mate@mostpribratislave.sk](mailto:j.mate@mostpribratislave.sk)
+##### Všeobecný email:  [kultura@mostpribratislave.sk](mailto:kultura@mostpribratislave.sk)
 
-Marek Luciak BSBA - člen komisie [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
+Mgr. Eva Drozdová - predsedkyňa komisie [drozdova@mostpribratislave.sk](mailto:drozdova@mostpribratislave.sk)
 
-Ing. Peter Hecht - člen komisie [hecht@mostpribratislave.sk](mailto:hecht@mostpribratislave.sk)
+Ing. Júlia Pavelková – členka komisie [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
 
-Ľuboslava Slaninková - členka komisie [slaninkova@mostpribratislave.sk](mailto:slaninkova@mostpribratislave.sk)
+Mgr. Michal Pataky - člen komisie [pataky@mostpribratislave.sk](mailto:pataky@mostpribratislave.sk)
 
-Tomáš Šemrinec - člen komisie [semrinec@mostpribratislave.sk](mailto:semrinec@mostpribratislave.sk)
+Ing. Dušan Nochta - člen komisie [nochta@mostpribratislave.sk](mailto:nochta@mostpribratislave.sk)
 
-Mgr. Michaela Šipošová - členka komisie [siposova@mostpribratislave.sk](mailto:siposova@mostpribratislave.sk)
+Ľuboslava Slaninková - členka komisie
 
-Mgr. Renáta Jurašková - členka komisie [sekretariat@mostpribratislave.sk](mailto:sekreatriat@mostpribratislave.sk)
+Rebeka Kittlerová - členka komisie
+
+Veronika Daitová - členka komisie
 
 #### 
 
 #### Komisia pre ochranu životného prostredia a verejného poriadku
 
-Martin Pôbiš - predseda komisie [pobis@mostpribratislave.sk](mailto:pobis@mostpribratislave.sk)
+##### Všeobecný email:  [ochranazp@mostpribratislave.sk](mailto:ochranazp@mostpribratislave.sk)
 
-Jozef Máté - člen komisie [j.mate@mostpribratislave.sk](mailto:j.mate@mostpribratislave.sk)
+Ing. Júlia Pavelková – predsedkyňa komisie [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
 
-Mgr. Michal Ragan - člen komisie [m.ragan@mostpribratislave.sk](mailto:m.ragan@mostpribratislave.sk)
+BSBA ,Marek Luciak - člen komisie [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
 
-Mgr. Janette Smažáková - členka komisie [smazakova@mostpribratislave.sk](mailto:smazakova@mostpribratislave.sk)
+René Foltyn - člen komisie
 
-Tomáš Šemrinec - člen komisie [semrinec@mostpribratislave.sk](mailto:semrinec@mostpribratislave.sk)
-
-Ján Veselka - člen komisie [veselka@mostpribratislave.sk](mailto:veselka@mostpribratislave.sk)
-
-Mgr. Veronika Veselá - členka komisie [odpady@mostpribratislave.sk](mailto:odpady@mostpribratislave.sl)
+Milan Mateička - člen komisie
 
 #### 
 
 #### Komisia na prešetrovanie a vybavovanie  sťažností
 
-Ing. František Mastný - predseda komisie [mastny@mostpribratislave.sk](mailto:mastny@mostpribratislave.sk)
+##### Všeobecný email:  [staznosti@mostpribratislave.sk](mailto:staznosti@mostpribratislave.sk)
 
-Mgr. Michal Ragan - člen komisie [m.ragan@mostpribratislave.sk](mailto:m.ragan@mostpribratislave.sk)
+BSBA ,Marek Luciak - predseda komisie [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
 
-JUDr. Igor Straka - člen komisie [straka@mostpribratislave.sk](mailto:straka@mostpribratislave.sk)
+Ing. Júlia Pavelková – členka komisie [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
+
+Martin Janták - člen komisie [jantak@mostpribratislave.sk](mailto:jantak@mostpribratislave.sk)
 
 #### Komisia na ochranu verejného záujmu pri výkone verejných funkcií
 
-Mgr. Ľudmila Trsťanová - predsedkyňa komisie [l.trstanova@mostpribratislave.sk](mailto:l.trstanova@mostpribratislave.sk)
+##### Všeobecný email:  [ovz@mostpribratislave.sk](mailto:ovz@mostpribratislave.sk)
 
-Ing. Marek Plocháň - člen komisie [plochan@mostpribratislave.sk](mailto:plochan@mostpribratislave.sk)
+Mgr. Michal Pataky - predseda komisie [pataky@mostpribratislave.sk](mailto:pataky@mostpribratislave.sk)
 
-Martin Pôbiš - člen komisie [pobis@mostpribratislave.sk](mailto:pobis@mostpribratislave.sk)
+Ing. Júlia Pavelková – členka komisie [pavelkova@mostpribratislave.sk](mailto:pavelkova@mostpribratislave.sk)
+
+BSBA ,Marek Luciak - člen komisie [m.luciak@mostpribratislave.sk](mailto:m.luciak@mostpribratislave.sk)
 
 ## Súbory na stiahnutie
 <ul class="file-list">

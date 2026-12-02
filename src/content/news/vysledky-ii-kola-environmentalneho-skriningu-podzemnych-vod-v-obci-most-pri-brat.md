@@ -2,7 +2,6 @@
 title: "Výsledky II. kola environmentálneho skríningu podzemných vôd v obci Most pri Bratislave: Spolupráca, výsledky a poďakovanie"
 date: 2026-11-25
 category: "Oznam"
-time: "10:57"
 image: "/media/74ef2996aad126ef.jpg"
 excerpt: "Výsledky II. kola environmentálneho skríningu podzemných vôd v obci Most pri Bratislave: Spolupráca, výsledky a poďakovanie"
 source: "https://www.mostpribratislave.sk/novinka/144858/vysledky-ii-kola-environmentalneho-skriningu-podzemnych-vod-v-obci-most-pri-bratislave-spolupraca-vysledky-a-podakovanie"
