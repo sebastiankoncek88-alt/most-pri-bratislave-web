@@ -3,7 +3,7 @@ title: "Projekty a verejné obstarávanie"
 section: urad
 group: "Obecný úrad"
 order: 5
-updated: 2026-12-02
+updated: 2026-12-03
 source: "https://www.mostpribratislave.sk/27761/referat-projektov-a-verejneho-obstaravania"
 ---
 

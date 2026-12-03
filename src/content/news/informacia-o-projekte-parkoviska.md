@@ -2,7 +2,6 @@
 title: "Informácia o projekte parkoviska"
 date: 2026-11-27
 category: "Oznam"
-time: "08:28"
 excerpt: "Organizované a zelenšie parkovanie pri základnej škole M.R. Štefánika"
 source: "https://www.mostpribratislave.sk/novinka/145041/informacia-o-projekte-parkoviska"
 ---

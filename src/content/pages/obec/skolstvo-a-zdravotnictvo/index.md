@@ -3,7 +3,7 @@ title: "Školstvo a zdravotníctvo"
 section: obec
 group: "Školy a zdravie"
 order: 10
-updated: 2026-12-02
+updated: 2026-12-03
 source: "https://www.mostpribratislave.sk/1382/skolstvo-a-zdravotnictvo"
 ---
 

@@ -2,7 +2,6 @@
 title: "Vianočný Most"
 date: 2026-11-27
 category: "Oznam"
-time: "11:57"
 image: "/media/f79a9aaf2c2dca31.png"
 excerpt: "dovoľujeme si Vás pozvať na slávnostné rozsvietenie adventného venca a divadelné predstavenie."
 source: "https://www.mostpribratislave.sk/novinka/145112/vianocny-most"

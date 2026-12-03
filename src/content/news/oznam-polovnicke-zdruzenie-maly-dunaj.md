@@ -2,7 +2,6 @@
 title: "Poľovnícke združenie Malý Dunaj"
 date: 2026-11-27
 category: "Oznam"
-time: "08:17"
 image: "/media/b0cd3986544624f5.jpg"
 excerpt: "Poľovnícke združenie Malý Dunaj Most pri Bratislave oznamuje, že :"
 source: "https://www.mostpribratislave.sk/novinka/145039/oznam-polovnicke-zdruzenie-maly-dunaj"

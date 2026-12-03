@@ -3,7 +3,7 @@ title: "Aktuálne oznamy k odpadom"
 section: odpady
 group: "Základné informácie"
 order: 2
-updated: 2026-01-27
+updated: 2026-12-02
 source: "https://www.mostpribratislave.sk/14163/aktualne-novinky"
 ---
 
@@ -21,4 +21,6 @@ source: "https://www.mostpribratislave.sk/14163/aktualne-novinky"
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/14163/zvozovy-harmonogram-od-juna-2024-120-l_240-l-nadoby-zelena-voda-tri-vody-nove-polia-studene-l-podjavorinskej.pdf"><span class="file-ext">PDF</span><span class="file-name">Zvozový harmonogram od júna 2024 - 120 l_240 l nádoby Zelená voda, Tri vody, Nové polia, Studené, Ľ.Podjavorinskej</span></a><span class="file-meta">284,55 KB · 5.6.2024</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/14163/zvozovy-harmonogram-od-juna-2024-1100-l-nadoby-plasty-papier-sklo.pdf"><span class="file-ext">PDF</span><span class="file-name">Zvozový harmonogram od júna 2024 - 1100 l nádoby plasty, papier, sklo</span></a><span class="file-meta">280,41 KB · 5.6.2024</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/14163/odpadove-hospodarstvo-most-pri-bratislave-2026.pdf"><span class="file-ext">PDF</span><span class="file-name">Odpadové hospodárstvo Most pri Bratislave 2026</span></a><span class="file-meta">1,12 MB · 27.1.2026</span></li>
+<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/14163/vyvozy-most-2_2027.pdf"><span class="file-ext">PDF</span><span class="file-name">Vývozy Most 2_2027</span></a><span class="file-meta">97,76 KB · 2.12.2026</span></li>
+<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/14163/vyvozy-most1_2027.pdf"><span class="file-ext">PDF</span><span class="file-name">vývozy Most1_2027</span></a><span class="file-meta">92,58 KB · 2.12.2026</span></li>
 </ul>
