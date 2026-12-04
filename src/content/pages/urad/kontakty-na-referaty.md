@@ -3,7 +3,7 @@ title: "Kontakty na referáty"
 section: urad
 group: "Obecný úrad"
 order: 1
-updated: 2026-11-25
+updated: 2026-12-03
 source: "https://www.mostpribratislave.sk/1401/kontakty-obecny-stavebny-matricny-urad"
 ---
 
@@ -97,7 +97,7 @@ web: [Viac informácií](/urad/socialne-veci/)
 
 Referát personálny a mzdový:
 
-Iveta Kvasnicová - [kvasnicova@mostpribratislave.sk](mailto:kvasnicova@mostpribratislave.sk)
+Alžbeta Štipalová - [personalne@mostpribratislave.sk](mailto:personalne@mostpribratislave.sk)
 
 web: [Viac informácií](/urad/personalny-a-mzdovy/)
 

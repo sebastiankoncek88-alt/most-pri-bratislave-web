@@ -3,7 +3,7 @@ title: "Komisie obecného zastupiteľstva"
 section: samosprava
 group: "Vedenie obce"
 order: 3
-updated: 2026-12-01
+updated: 2026-12-03
 source: "https://www.mostpribratislave.sk/1406/komisie-oz"
 ---
 
@@ -62,6 +62,8 @@ Mgr. Michal Pataky - člen komisie [pataky@mostpribratislave.sk](mailto:pataky@m
 Ing. Dušan Nochta - člen komisie [nochta@mostpribratislave.sk](mailto:nochta@mostpribratislave.sk)
 
 Ľuboslava Slaninková - členka komisie
+
+Renáta Kittlerová - členka komisie
 
 Rebeka Kittlerová - členka komisie
 
