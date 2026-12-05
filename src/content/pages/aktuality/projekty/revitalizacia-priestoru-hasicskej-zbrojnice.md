@@ -4,7 +4,7 @@ section: aktuality
 group: "Z obce"
 order: 10.509
 parent: "projekty"
-updated: 2026-12-04
+updated: 2026-12-05
 source: "https://www.mostpribratislave.sk/31543/revitalizacia-priestoru-hasicskej-zbrojnice"
 ---
 

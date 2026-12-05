@@ -3,7 +3,7 @@ title: "Farnosť"
 section: obec
 group: "Kultúra, šport, spolky"
 order: 33
-updated: 2026-12-04
+updated: 2026-12-05
 source: "https://www.mostpribratislave.sk/1381/farnost"
 ---
 
