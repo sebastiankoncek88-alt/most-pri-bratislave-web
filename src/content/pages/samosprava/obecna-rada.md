@@ -3,15 +3,15 @@ title: "Obecná rada"
 section: samosprava
 group: "Vedenie obce"
 order: 4
-updated: 2026-01-26
+updated: 2026-12-07
 source: "https://www.mostpribratislave.sk/1407/obecna-rada"
 ---
 
 Rada je 3-členná, je to poradný orgán starostu obce. Rieši aktuálne otázky diania v obci. Závažnejšie problémy predkladá na schválenie obecnému zastupiteľstvu. Zasadá 1 krát za 2 mesiace.
 
-1. Ing. František Mastný
-2. Ing. Marek Rendek
-3. Ing. Marek Plocháň
+1. BSBA Marek Luciak
+2. Martin Janták
+3. Ing. Júlia Pavelková
 
 ## Súbory na stiahnutie
 <ul class="file-list">
