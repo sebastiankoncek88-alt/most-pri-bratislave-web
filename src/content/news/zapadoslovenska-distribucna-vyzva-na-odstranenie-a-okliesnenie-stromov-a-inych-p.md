@@ -2,7 +2,6 @@
 title: "Západoslovenská distribučná - výzva na odstránenie a okliesnenie stromov a iných porastov"
 date: 2026-11-30
 category: "Oznam"
-time: "16:47"
 image: "/media/ee2f37ef33b884f7.jpg"
 excerpt: "Západoslovenská distribučná - výzva na odstránenie a okliesnenie stromov a iných porastov"
 source: "https://www.mostpribratislave.sk/novinka/145320/zapadoslovenska-distribucna-vyzva-na-odstranenie-a-okliesnenie-stromov-a-inych-porastov"
