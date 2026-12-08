@@ -18,4 +18,4 @@ Pracovisko bude zabezpečené signalizačnými vozíkmi a doprava bude počas re
 
 Ďakujeme za pochopenie.
 
-[Viac informácií](/aktuality/spravy/oprava-poskodenej-vodiacej-steny-v-krizovatke-ulic-bratislavska-a-nalepkova/)
+[Viac informácií](https://www.mostpribratislave.sk/novinka/144265/oprava-poskodenej-vodiacej-steny-v-krizovatke-ulic-bratislavska-a-nalepkova)
