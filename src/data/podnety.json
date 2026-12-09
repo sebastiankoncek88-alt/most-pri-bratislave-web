@@ -1,9 +1,27 @@
 {
  "stats": {
-  "open": 2,
-  "solved": 1666
+  "open": 3,
+  "solved": 1667
  },
  "items": [
+  {
+   "id": "16872",
+   "title": "Nefunkčné verejné osvetlenie",
+   "status": "Práve riešime",
+   "received": "2026-12-09",
+   "answered": null,
+   "answer": "Dobrý deň prajem.  \n  \npracujem na tom od minulého týždňa.\n\npodnet nechám v riešení.\n\nv krátkom čase Vás budem informovať o stretnutí s developerom\n\ns pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16872/nefunkcne-verejne-osvetlenie"
+  },
+  {
+   "id": "16871",
+   "title": "Zápisnica z OZ (zo dňa 23.11.2026)",
+   "status": "Vyriešený",
+   "received": "2026-12-09",
+   "answered": "2026-12-09",
+   "answer": "Dobrý deň p. Šipošová\n\nospravedlňujem sa Vám za nedodržanie štandardov a procesov ktoré pri overovaní zápisnice určite patria.\n\nNastala pomerne jednoduchá administratívna chyba medzi mnou a asistentkou. Proces sme si na úrade vyjasnili a trochu upravili. Do budúcna by sa podobné chyby stávať nemali.\n\nVerím, že sme si situáciu telefonicky vysvetlili.\n\nďakujem Vám za Vašu ústretovosť pri vyriešení tohto problému.\n\nS pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16871/zapisnica-z-oz-zo-dna-23112026"
+  },
   {
    "id": "16866",
    "title": "Verejné informácie pre všetkých občanov – reakcia na odpoveď starostu",
@@ -165,24 +183,6 @@
    "answered": "2026-11-26",
    "answer": "Dobrý deň prajem,\n\nďakujem Vám veľmi pekne za informáciu. pracovníka upozorním.\n\nmrzí ma, že sa takáto situácia vôbec stala. dám si pozor, aby sa podobné už neopakovalo.\n\ns pozdravom,\n\nŠoltés",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16757/zber-textilu-do-komunalu"
-  },
-  {
-   "id": "16734",
-   "title": "Pošta - kedy si vyzdvihnúť zásielku do vlastných rúk ?",
-   "status": "Vyriešený",
-   "received": "2026-11-18",
-   "answered": "2026-11-18",
-   "answer": "Dobrý deň,\n\nrozumiem Vašej nespokojnosti, najmä ak ide o zásielku do vlastných rúk a vzhľadom na pracovný čas je pre Vás náročné zabezpečiť si jej prevzatie.\n\nDovoľujem si však upozorniť, že pobočka Slovenskej pošty v Moste pri Bratislave nie je zriadená ani prevádzkovaná obcou. Obec preto nemá kompetenciu určovať jej otváracie hodiny, zabezpečovať personálne obsadenie ani rozhodovať o zmenách prevádzkového režimu.\n\nPre lepšiu predstavu, ide o obdobnú situáciu, ako keď má obyvateľ výhrady k otváracím hodinám súkromnej prevádzky alebo ambulancie. Obec môže na problém upozorniť alebo podnet sprostredkovať, nemôže však rozhodovať o organizácii jej prevádzky.\n\nOznamy o zatvorení pošty zverejňujeme v dobrej viere, aby sme obyvateľov včas informovali a predišli zbytočným cestám na pobočku.\n\nVáš podnet týkajúci sa opakovaného zatvárania pobočky a nedostatočných možností vyzdvihnutia zásielok je preto potrebné adresovať priamo Slovenskej pošte, ktorá je za poskytovanie týchto služieb zodpovedná.\n\nSvoje otázky, pripomienky a požiadavky môžete zaslať na zákaznícky servis Slovenskej pošty prostredníctvom e-mailovej adresy [**zakaznickyservis@slposta.sk**](mailto:zakaznickyservis@slposta.sk).\n\nĎakujem za pochopenie.\n\nS pozdravom,\n\nRentková.",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16734/posta-kedy-si-vyzdvihnut-zasielku-do-vlastnych-ruk"
-  },
-  {
-   "id": "16715",
-   "title": "Osvetlenie M.R.Štefánika",
-   "status": "Vyriešený",
-   "received": "2026-11-16",
-   "answered": "2026-11-16",
-   "answer": "Dobrý deň,\n\nďakujem veľmi pekne za nahlásenie nefungujúceho verejného osvetlenia.\n\nPožiadam obecného elektrikára, aby preveril funkčnosť verejného osvetlenia v zadnej časti sídliska na ulici M. R. Štefánika, a to na parkoviskách aj pri príjazdovej ceste, a zistil príčinu jeho nefunkčnosti.\n\nĎakujem za upozornenie.\n\nS pozdravom,\n\nRentková.",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16715/osvetlenie-mrstefanika"
   }
  ]
 }

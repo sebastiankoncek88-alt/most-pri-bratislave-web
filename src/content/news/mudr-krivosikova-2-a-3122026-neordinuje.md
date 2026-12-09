@@ -2,7 +2,6 @@
 title: "MUDr. Krivošíková 2. a 3.12.2026 neordinuje"
 date: 2026-12-01
 category: "Oznam"
-time: "10:25"
 image: "/media/fc710a680dc0a62c.jpg"
 excerpt: "MUDr. Krivošíková 2. a 3.12.2026 neordinuje"
 source: "https://www.mostpribratislave.sk/novinka/145384/mudr-krivosikova-2-a-3122026-neordinuje"

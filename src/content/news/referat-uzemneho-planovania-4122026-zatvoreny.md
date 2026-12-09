@@ -2,7 +2,6 @@
 title: "Referát územného plánovania - 4.12.2026 - zatvorený"
 date: 2026-12-01
 category: "Obecný úrad"
-time: "10:43"
 excerpt: "Referát územného plánovania - 4.12.2026 - ZATVORENÝ"
 source: "https://www.mostpribratislave.sk/novinka/145389/referat-uzemneho-planovania-4122026-zatvoreny"
 ---
