@@ -2,7 +2,6 @@
 title: "Harmonogram vývozov komunálneho odpadu na rok 2027"
 date: 2026-12-02
 category: "Odpady"
-time: "09:00"
 image: "/media/729850ecadc6ac6b.jpg"
 excerpt: "Harmonogram vývozov komunálneho odpadu na rok 2027"
 source: "https://www.mostpribratislave.sk/novinka/145460/harmonogram-vyvozov-komunalneho-odpadu-na-rok-2027"

@@ -3,7 +3,7 @@ title: "Životné prostredie"
 section: odpady
 group: "Viac informácií"
 order: 22
-updated: 2026-10-01
+updated: 2026-12-11
 source: "https://www.mostpribratislave.sk/1715/zivotne-prostredie"
 ---
 
@@ -22,11 +22,5 @@ V priebehu mesiaca júl by mali byť k dispozícii ešte rozbory dvoch vzoriek
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/rozbor-vody-vysledky.pdf"><span class="file-ext">PDF</span><span class="file-name">Rozbor vody - výsledky</span></a><span class="file-meta">2,64 MB · 30.6.2017</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/rozbor_vody_6_2020.pdf"><span class="file-ext">PDF</span><span class="file-name">rozbor_vody_6_2020</span></a><span class="file-meta">7,01 MB · 25.6.2020</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/hydrant-s-r-o-monitoring-kvality-podzemnych-vod.pdf"><span class="file-ext">PDF</span><span class="file-name">Hydrant s.r.o. - Monitoring kvality podzemných vôd</span></a><span class="file-meta">5,96 MB · 10.7.2020</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania</span></a><span class="file-meta">100,09 KB · 1.12.2025</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania-121_2026.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania 121_2026</span></a><span class="file-meta">97,03 KB · 14.1.2026</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_13022026.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_13022026</span></a><span class="file-meta">97,04 KB · 13.2.2026</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_krajcirova.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Krajčírová</span></a><span class="file-meta">96,9 KB · 28.8.2026</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_mazanovska.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Mazanovská</span></a><span class="file-meta">99,98 KB · 28.9.2026</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_skopova.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Škopová</span></a><span class="file-meta">96,97 KB · 29.9.2026</span></li>
-<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_sedlak.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Sedlák</span></a><span class="file-meta">98,16 KB · 1.10.2026</span></li>
+<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_plazakova.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Plazáková</span></a><span class="file-meta">96,93 KB · 11.12.2026</span></li>
 </ul>

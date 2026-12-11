@@ -2,7 +2,6 @@
 title: "Hľadáme odborníkov do komisií obecného zastupiteľstva"
 date: 2026-12-08
 category: "Obecný úrad"
-time: "13:14"
 excerpt: "Hľadáme odborníkov do komisií obecného zastupiteľstva"
 source: "https://www.mostpribratislave.sk/novinka/145852/hladame-odbornikov-do-komisii-obecneho-zastupitelstva"
 ---
