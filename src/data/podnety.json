@@ -1,7 +1,7 @@
 {
  "stats": {
   "open": 6,
-  "solved": 1667
+  "solved": 1668
  },
  "items": [
   {
@@ -34,10 +34,10 @@
   {
    "id": "16872",
    "title": "Nefunkčné verejné osvetlenie",
-   "status": "Práve riešime",
+   "status": "Vyriešený",
    "received": "2026-12-09",
-   "answered": null,
-   "answer": "Dobrý deň prajem.  \n  \npracujem na tom od minulého týždňa.\n\npodnet nechám v riešení.\n\nv krátkom čase Vás budem informovať o stretnutí s developerom\n\ns pozdravom,\n\nŠoltés",
+   "answered": "2026-12-14",
+   "answer": "Dobrý deň prajem.  \n  \npracujem na tom od minulého týždňa.\n\npodnet nechám v riešení.\n\nv krátkom čase Vás budem informovať o stretnutí s developerom\n\ns pozdravom,\n\nŠoltés\n\ndobrý deň.\n\naktuálne by malo byť osvetlenie funčné. Bol Nám však nahlásený dlhodobo neriešený problém s poškodeným káblom a tak aktuálne riešime komplexnejšiu opravu.\n\ns pozdravom,\n\nŠoltés",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16872/nefunkcne-verejne-osvetlenie"
   },
   {
@@ -48,6 +48,15 @@
    "answered": "2026-12-09",
    "answer": "Dobrý deň p. Šipošová\n\nospravedlňujem sa Vám za nedodržanie štandardov a procesov ktoré pri overovaní zápisnice určite patria.\n\nNastala pomerne jednoduchá administratívna chyba medzi mnou a asistentkou. Proces sme si na úrade vyjasnili a trochu upravili. Do budúcna by sa podobné chyby stávať nemali.\n\nVerím, že sme si situáciu telefonicky vysvetlili.\n\nďakujem Vám za Vašu ústretovosť pri vyriešení tohto problému.\n\nS pozdravom,\n\nŠoltés",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16871/zapisnica-z-oz-zo-dna-23112026"
+  },
+  {
+   "id": "16868",
+   "title": "Žiadosť o obnovenie priechodu pre chodcov na ul. Bratislavská - dátum stretnutia s DI",
+   "status": "Práve riešime",
+   "received": "2026-12-08",
+   "answered": null,
+   "answer": "Ďakujem Vám veľmi pekne za doplnenie podkaldov na stretnutie s DI.\n\ntermín Vám ešte neviem potvrdiť, hľadáme termín ktorý vyhovuje všetkým zúčastneným.  \nnechám podnet ako \"v riešení\" a po doplnení dátumu Vás budem informovať.\n\ns pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16868/ziadost-o-obnovenie-priechodu-pre-chodcov-na-ul-bratislavska-datum-stretnutia-s-di"
   },
   {
    "id": "16866",
@@ -174,15 +183,6 @@
    "answered": "2026-11-26",
    "answer": "Dobrý deň prajem.\n\nďakujem veľmi pekne za Váš záujem. prosím Vás napíšte mi na mail [starosta@mostpribratislave.sk](mailto:starosta@mostpribratislave.sk)\n\nposuniem Vám kontakt na organizačný tím.\n\nvopred ďakujem.\n\nŠoltés",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16791/vianocne-trhy"
-  },
-  {
-   "id": "16783",
-   "title": "Vysvetlenie postupu prác pri realizácii dlažby - Budovateľská ul.",
-   "status": "Vyriešený",
-   "received": "2026-11-25",
-   "answered": "2026-12-07",
-   "answer": "Dobrý deň prajem.\n\nprosím Vás o strpenie v riešení Budovateľskej z mojej strany.\n\nDnes ráno som komunikoval s TDI stavby. Dostali kompetencie na plynulý posun prác. V pondelok máme veľké koordinačné stretnutie. Budem obyvateľov informovať na zvolanom stretnutí s občanmi v priebehu budúceho týždňa.\n\nDnes práce pokračovať nebudú, zajtra si to prejdem sám..\n\ns pozdravom,\n\nŠoltés\n\nDobrý deň,\n\nverím, že stretnutie s občanmi a následná komunikácia zodpovedala Vaše dotazy.\n\nv prípade ďalších otázok ma prosím kontaktujte.\n\ns pozdravom,\n\nŠoltés",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16783/vysvetlenie-postupu-prac-pri-realizacii-dlazby-budovatelska-ul"
   }
  ]
 }
