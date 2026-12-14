@@ -3,7 +3,7 @@ title: "Služby v obci"
 section: obec
 group: "Služby a doprava"
 order: 20
-updated: 2026-12-13
+updated: 2026-12-14
 source: "https://www.mostpribratislave.sk/1379/sluzby-v-obci"
 ---
 
