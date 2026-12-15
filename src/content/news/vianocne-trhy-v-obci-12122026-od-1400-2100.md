@@ -2,7 +2,6 @@
 title: "Vianočné trhy v obci - 12.12.2026 od 14:00 - 21:00"
 date: 2026-12-11
 category: "Oznam"
-time: "08:57"
 image: "/media/beba8af11e710734.jpg"
 excerpt: "Pozývame všetkých občanov na vianočné trhy, ktoré sa budú konať v sobotu 12.12.2026 v sobotu od 14:00 - 21:00"
 source: "https://www.mostpribratislave.sk/novinka/146097/vianocne-trhy-v-obci-12122026-od-1400-2100"

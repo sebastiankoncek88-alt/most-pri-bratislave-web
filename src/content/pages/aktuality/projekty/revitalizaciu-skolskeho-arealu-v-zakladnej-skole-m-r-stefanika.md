@@ -2,7 +2,7 @@
 title: "Revitalizáciu školského areálu v Základnej škole M. R. Štefánika"
 section: aktuality
 group: "Z obce"
-order: 10.5093
+order: 10.5092
 parent: "projekty"
 updated: 2026-11-17
 source: "https://www.mostpribratislave.sk/31657/revitalizaciu-skolskeho-arealu-v-zakladnej-skole-m-r-stefanika"
