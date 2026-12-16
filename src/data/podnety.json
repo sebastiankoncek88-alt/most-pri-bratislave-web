@@ -1,9 +1,18 @@
 {
  "stats": {
   "open": 6,
-  "solved": 1668
+  "solved": 1669
  },
  "items": [
+  {
+   "id": "16926",
+   "title": "Stránka obce",
+   "status": "Vyriešený",
+   "received": "2026-12-16",
+   "answered": "2026-12-16",
+   "answer": "Dobrý deň p. Kiliková.\n\nmne sa nepáči naša oficiálna stránka všeobecne ;)\n\ncelá stránka bude prekopaná od základu.. od vizuálu po vyhľadávanie, či zverejňovanie dokumentov.\n\nLen mi prosím dajte chvíľu čas. Teraz riešim problémy takpovediac existenčné pre našu obec.\n\nS pozdravom,\n\nŠoltés",
+   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16926/stranka-obce"
+  },
   {
    "id": "16881",
    "title": "Koncert",
@@ -174,15 +183,6 @@
    "answered": "2026-11-26",
    "answer": "Dobrý deň prajem.\n\nmomentálny stav je taký, že obec nemá zabezpečený výkon zimnej údržby. tak isto soľ, ktorá bola v minulosti naskladnená bola nevhodná pre použitie v strojoch.  \ntúto informáciu som dostal utorok okolo obeda.\n\nv priebehu včerajšieho dňa sme zabezpečili aspoň základný výkon v réžii obce a zároveň sa nám podarilo posilniť vlastné kapacity externým dodávateľom.\n\nprosím Vás o strpenie. v rámci možností sa budú páni z údržby venovať každej časti obce.\n\ns pozdravom,\n\nŠoltés",
    "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16792/staznost"
-  },
-  {
-   "id": "16791",
-   "title": "Vianočné trhy",
-   "status": "Vyriešený",
-   "received": "2026-11-26",
-   "answered": "2026-11-26",
-   "answer": "Dobrý deň prajem.\n\nďakujem veľmi pekne za Váš záujem. prosím Vás napíšte mi na mail [starosta@mostpribratislave.sk](mailto:starosta@mostpribratislave.sk)\n\nposuniem Vám kontakt na organizačný tím.\n\nvopred ďakujem.\n\nŠoltés",
-   "url": "https://www.mostpribratislave.sk/podnety-a-otazky/16791/vianocne-trhy"
   }
  ]
 }
