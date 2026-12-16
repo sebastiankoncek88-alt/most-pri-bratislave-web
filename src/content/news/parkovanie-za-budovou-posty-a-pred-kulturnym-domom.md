@@ -2,7 +2,6 @@
 title: "Parkovanie za budovou pošty a pred kultúrnym domom"
 date: 2026-12-11
 category: "Oznam"
-time: "09:08"
 image: "/media/bf270006292dd320.jpg"
 excerpt: "Parkovanie za budovou pošty a pred kultúrnym domom"
 source: "https://www.mostpribratislave.sk/novinka/146102/parkovanie-za-budovou-posty-a-pred-kulturnym-domom"

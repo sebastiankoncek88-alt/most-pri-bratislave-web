@@ -3,7 +3,7 @@ title: "Životné prostredie"
 section: odpady
 group: "Viac informácií"
 order: 22
-updated: 2026-12-11
+updated: 2026-12-16
 source: "https://www.mostpribratislave.sk/1715/zivotne-prostredie"
 ---
 
@@ -23,4 +23,5 @@ V priebehu mesiaca júl by mali byť k dispozícii ešte rozbory dvoch vzoriek
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/rozbor_vody_6_2020.pdf"><span class="file-ext">PDF</span><span class="file-name">rozbor_vody_6_2020</span></a><span class="file-meta">7,01 MB · 25.6.2020</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/hydrant-s-r-o-monitoring-kvality-podzemnych-vod.pdf"><span class="file-ext">PDF</span><span class="file-name">Hydrant s.r.o. - Monitoring kvality podzemných vôd</span></a><span class="file-meta">5,96 MB · 10.7.2020</span></li>
 <li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_plazakova.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Plazáková</span></a><span class="file-meta">96,93 KB · 11.12.2026</span></li>
+<li><a href="https://www.mostpribratislave.sk/data/page/mostpribratislave/1715/oznamenie-o-zacati-spravneho-konania_materska-skola.pdf"><span class="file-ext">PDF</span><span class="file-name">oznámenie o začatí správneho konania_Materská škola</span></a><span class="file-meta">97,34 KB · 16.12.2026</span></li>
 </ul>
