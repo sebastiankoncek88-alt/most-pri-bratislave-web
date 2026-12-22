@@ -2,7 +2,6 @@
 title: "Detská ambulancia v Tomášove - zastupovanie počas neprítomnosti"
 date: 2026-12-11
 category: "Oznam"
-time: "11:22"
 image: "/media/5d77dc1415e2f324.jpg"
 excerpt: "Detská ambulancia v Tomášove - zastupovanie počas neprítomnosti"
 source: "https://www.mostpribratislave.sk/novinka/146133/detska-ambulancia-v-tomasove-zastupovanie-pocas-nepritomnosti"
