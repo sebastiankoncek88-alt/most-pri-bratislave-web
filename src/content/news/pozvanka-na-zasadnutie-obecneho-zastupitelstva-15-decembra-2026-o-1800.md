@@ -2,7 +2,6 @@
 title: "Pozvánka na zasadnutie Obecného zastupiteľstva 15. decembra 2026 o 18:00"
 date: 2026-12-11
 category: "Kultúra a šport"
-time: "10:52"
 excerpt: "Pozvánka na zasadnutie Obecného zastupiteľstva 15. decembra 2026 o 18:00"
 source: "https://www.mostpribratislave.sk/novinka/146127/pozvanka-na-zasadnutie-obecneho-zastupitelstva-15-decembra-2026-o-1800"
 ---
