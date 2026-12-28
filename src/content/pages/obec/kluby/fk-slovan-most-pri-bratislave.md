@@ -4,7 +4,7 @@ section: obec
 group: "Kultúra, šport, spolky"
 order: 32.5117
 parent: "kluby"
-updated: 2026-12-28
+updated: 2026-12-29
 source: "https://www.mostpribratislave.sk/1399/fk-slovan-most-pri-bratislave"
 ---
 
