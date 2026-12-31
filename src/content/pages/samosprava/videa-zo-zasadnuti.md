@@ -15,6 +15,7 @@ source: "https://www.mostpribratislave.sk/9854/videa-zo-zasadnutia-oz"
 | OZ 25.6.2026 | [https://youtu.be/mvR98HdBAlU](https://youtu.be/mvR98HdBAlU) | | | | | | | | |
 | OZ 27.8.2026 | [https://youtu.be/U5b4\_1NUN7g](https://youtu.be/U5b4_1NUN7g) | | | | | | | | |
 | OZ 15.10.2026 | [https://youtu.be/1XMQmkZrz4o](https://youtu.be/1XMQmkZrz4o) | | | | | | | | |
+| OZ 15.12.2026 | [https://youtu.be/IdTKz7KM-xI?si=iT\_yGAWxbIEkbDJi](https://youtu.be/IdTKz7KM-xI?si=iT_yGAWxbIEkbDJi) | | | | | | | | |
 
 | **2025 - Obecné zastupiteľstvo Most pri Bratislave** | | | | | | | | | |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
