@@ -3,7 +3,7 @@ title: "Kluby a spolky"
 section: obec
 group: "Kultúra, šport, spolky"
 order: 32
-updated: 2026-12-31
+updated: 2027-01-01
 source: "https://www.mostpribratislave.sk/1383/kluby"
 ---
 

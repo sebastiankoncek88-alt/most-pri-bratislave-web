@@ -3,7 +3,7 @@ title: "Projekty obce"
 section: aktuality
 group: "Z obce"
 order: 10
-updated: 2026-12-31
+updated: 2027-01-01
 source: "https://www.mostpribratislave.sk/31251/projekty"
 ---
 
