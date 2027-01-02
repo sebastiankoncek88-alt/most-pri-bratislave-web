@@ -4,7 +4,7 @@ section: aktuality
 group: "Z obce"
 order: 10.5089
 parent: "projekty"
-updated: 2027-01-01
+updated: 2027-01-02
 source: "https://www.mostpribratislave.sk/31273/revitalizacia-vozovky-na-ul-pri-hasicskej-zbrojnici"
 ---
 
